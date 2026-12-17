@@ -1,22 +1,21 @@
 # CPU Monitor
 
-Ein leichtgewichtiges Python-CLI-Dashboard für die aktuelle CPU-Auslastung. Es
-zeigt die Gesamtauslastung, einzelne logische Kerne und einen Verlauf der letzten
-Messungen in einer Live-Ansicht.
+A lightweight Python CLI dashboard for monitoring CPU usage. It displays total
+usage, per-core usage, and a live chart of recent measurements.
 
-## Funktionen
+## Features
 
-- Live-Dashboard mit farbigen Auslastungsbalken und Verlaufsgrafik
-- Anzeige der Auslastung pro logischem CPU-Kern
-- Anpassbares Messintervall
-- Kompakte Textausgabe für schmale Terminals und Weiterleitungen
-- Einzelmessung und JSON-Ausgabe für Skripte
-- Farben werden in nicht-interaktiven Ausgaben automatisch deaktiviert
+- Live dashboard with colored usage bars and a history chart
+- Usage breakdown for each logical CPU core
+- Configurable sampling interval
+- Compact output for narrow terminals and redirected output
+- Single-sample and JSON output for scripts
+- Colors are automatically disabled for non-interactive output
 
-## Voraussetzungen
+## Requirements
 
-- Python 3.8 oder neuer
-- Windows, macOS oder Linux
+- Python 3.8 or later
+- Windows, macOS, or Linux
 
 ## Installation
 
@@ -26,7 +25,7 @@ py -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-In einer Unix-Shell:
+On Unix-like shells:
 
 ```sh
 python3 -m venv .venv
@@ -34,41 +33,41 @@ python3 -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-## Verwendung
+## Usage
 
-Live-Dashboard starten:
+Start the live dashboard:
 
 ```sh
 python cpu_monitor.py
 ```
 
-Das Messintervall auf eine halbe Sekunde setzen:
+Set the sampling interval to half a second:
 
 ```sh
 python cpu_monitor.py --interval 0.5
 ```
 
-Eine einzelne Dashboard-Ausgabe anzeigen oder eine Messung als JSON ausgeben:
+Display a single dashboard sample or output a measurement as JSON:
 
 ```sh
 python cpu_monitor.py --once
 python cpu_monitor.py --json
 ```
 
-Weitere Optionen:
+Available options:
 
-| Option | Beschreibung |
+| Option | Description |
 | --- | --- |
-| `-i`, `--interval SEKUNDEN` | Messintervall ab 0,1 Sekunden; Standard ist 1 Sekunde |
-| `--once` | Eine Messung als Dashboard ausgeben und beenden |
-| `--json` | Eine Messung als JSON ausgeben und beenden |
-| `--compact` | Kompakte Einzeilen-Ansicht statt des Dashboards |
-| `--no-color` | Farben deaktivieren |
-| `-h`, `--help` | Hilfe anzeigen |
+| `-i`, `--interval SECONDS` | Sampling interval of at least 0.1 seconds; defaults to 1 second |
+| `--once` | Display one dashboard sample and exit |
+| `--json` | Output one measurement as JSON and exit |
+| `--compact` | Use compact single-line output instead of the dashboard |
+| `--no-color` | Disable colors |
+| `-h`, `--help` | Show help |
 
-In einer Pipe oder bei umgeleiteter Ausgabe wechselt das Programm automatisch
-zu einer schlichten Zeile pro Messung. Mit `--json` enthält das Objekt
-`timestamp`, `total` und `per_core`.
+When output is piped or redirected, the program automatically switches to a
+plain line per measurement. The JSON object contains `timestamp`, `total`, and
+`per_core`.
 
 ## Tests
 
