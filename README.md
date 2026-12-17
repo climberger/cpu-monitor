@@ -12,9 +12,13 @@ usage, per-core usage, and a live chart of recent measurements.
 - Single-sample and JSON output for scripts
 - Colors are automatically disabled for non-interactive output
 
-## Screenshot
+## See It in Action
 
-![CPU Monitor live dashboard](assets/cpu-monitor-dashboard.png)
+<p align="center">
+  <img src="assets/cpu-monitor-dashboard.png" alt="CPU Monitor live dashboard showing overall and per-core usage" width="100%">
+</p>
+
+<p align="center"><em>Live CPU usage with a rolling per-core breakdown.</em></p>
 
 ## Requirements
 
