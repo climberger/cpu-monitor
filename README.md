@@ -12,6 +12,10 @@ usage, per-core usage, and a live chart of recent measurements.
 - Single-sample and JSON output for scripts
 - Colors are automatically disabled for non-interactive output
 
+## Screenshot
+
+![CPU Monitor live dashboard](assets/cpu-monitor-dashboard.png)
+
 ## Requirements
 
 - Python 3.8 or later
